@@ -1,7 +1,7 @@
-# Security Issues - SummArIze
+# Security Issues - summArIze
 
 ## Overview
-SummArIze prioritizes the protection of user data and academic content through secure authentication, controlled access, and responsible handling of AI interactions. Our goal is to prevent unauthorized access, data leaks, and misuse of the platform.
+summArIze prioritizes the protection of user data and academic content through secure authentication, controlled access, and responsible handling of AI interactions. Our goal is to prevent unauthorized access, data leaks, and misuse of the platform.
 
 ## 1. Security Concerns
 - Unauthorized access to user accounts and study materials.
@@ -10,7 +10,7 @@ SummArIze prioritizes the protection of user data and academic content through s
 - Risks associated with storing and processing user-uploaded files.
 
 ## 2. Sensitive Information and Protection
-SummArIze handles the following sensitive information:
+summArIze handles the following sensitive information:
 - User account data (e.g., email, authentication credentials)
 - User-uploaded academic content (notes, slides, documents)
 - AI-generated summaries and quizzes tied to user accounts
